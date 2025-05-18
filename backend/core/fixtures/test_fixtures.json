@@ -1,0 +1,2394 @@
+[
+  {
+    "model": "core.indicator",
+    "pk": 1,
+    "fields": {
+      "name": "Employment",
+      "code": "EMP"
+    }
+  },
+  {
+    "model": "core.indicator",
+    "pk": 2,
+    "fields": {
+      "name": "Gross added value nominal",
+      "code": "GAVN"
+    }
+  },
+  {
+    "model": "core.indicator",
+    "pk": 3,
+    "fields": {
+      "name": "Gross added value real",
+      "code": "GAVR"
+    }
+  },
+  {
+    "model": "core.indicator",
+    "pk": 4,
+    "fields": {
+      "name": "Gross domestic product nominal",
+      "code": "GDPN"
+    }
+  },
+  {
+    "model": "core.indicator",
+    "pk": 5,
+    "fields": {
+      "name": "Gross domestic product real",
+      "code": "GDPR"
+    }
+  },
+  {
+    "model": "core.region",
+    "pk": 1,
+    "fields": {
+      "name": "Switzerland",
+      "code": "CH"
+    }
+  },
+  {
+    "model": "core.region",
+    "pk": 2,
+    "fields": {
+      "name": "Zurich",
+      "code": "ZH"
+    }
+  },
+  {
+    "model": "core.region",
+    "pk": 3,
+    "fields": {
+      "name": "Basel",
+      "code": "BS"
+    }
+  },
+  {
+    "model": "core.region",
+    "pk": 4,
+    "fields": {
+      "name": "Bern",
+      "code": "BE"
+    }
+  },
+  {
+    "model": "core.industry",
+    "pk": 1,
+    "fields": {
+      "name": "Primary",
+      "code": "A0103"
+    }
+  },
+  {
+    "model": "core.industry",
+    "pk": 2,
+    "fields": {
+      "name": "Secondary",
+      "code": "A0543"
+    }
+  },
+  {
+    "model": "core.industry",
+    "pk": 3,
+    "fields": {
+      "name": "Tertiary",
+      "code": "A4598"
+    }
+  },
+  {
+    "model": "core.industry",
+    "pk": 4,
+    "fields": {
+      "name": "Total",
+      "code": "AGW"
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 1,
+    "fields": {
+      "year": 2000,
+      "value": 222.67,
+      "indicator": 1,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 2,
+    "fields": {
+      "year": 2001,
+      "value": 216.53,
+      "indicator": 1,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 3,
+    "fields": {
+      "year": 2002,
+      "value": 228.77,
+      "indicator": 1,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 4,
+    "fields": {
+      "year": 2003,
+      "value": 209.74,
+      "indicator": 1,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 5,
+    "fields": {
+      "year": 2004,
+      "value": 215.87,
+      "indicator": 1,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 6,
+    "fields": {
+      "year": 2005,
+      "value": 218.43,
+      "indicator": 1,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 7,
+    "fields": {
+      "year": 2006,
+      "value": 215.76,
+      "indicator": 1,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 8,
+    "fields": {
+      "year": 2007,
+      "value": 223.64,
+      "indicator": 1,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 9,
+    "fields": {
+      "year": 2008,
+      "value": 223.74,
+      "indicator": 1,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 10,
+    "fields": {
+      "year": 2009,
+      "value": 228.73,
+      "indicator": 1,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 11,
+    "fields": {
+      "year": 2010,
+      "value": 216.59,
+      "indicator": 1,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 12,
+    "fields": {
+      "year": 2011,
+      "value": 217.09,
+      "indicator": 1,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 13,
+    "fields": {
+      "year": 2012,
+      "value": 209.29,
+      "indicator": 1,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 14,
+    "fields": {
+      "year": 2013,
+      "value": 215.74,
+      "indicator": 1,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 15,
+    "fields": {
+      "year": 2014,
+      "value": 215.47,
+      "indicator": 1,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 16,
+    "fields": {
+      "year": 2015,
+      "value": 217.05,
+      "indicator": 1,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 17,
+    "fields": {
+      "year": 2016,
+      "value": 210.1,
+      "indicator": 1,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 18,
+    "fields": {
+      "year": 2017,
+      "value": 219.2,
+      "indicator": 1,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 19,
+    "fields": {
+      "year": 2018,
+      "value": 219.42,
+      "indicator": 1,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 20,
+    "fields": {
+      "year": 2019,
+      "value": 212.84,
+      "indicator": 1,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 21,
+    "fields": {
+      "year": 2020,
+      "value": 219.53,
+      "indicator": 1,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 22,
+    "fields": {
+      "year": 2021,
+      "value": 224.11,
+      "indicator": 1,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 23,
+    "fields": {
+      "year": 2022,
+      "value": 210.48,
+      "indicator": 1,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 24,
+    "fields": {
+      "year": 2023,
+      "value": 226.21,
+      "indicator": 1,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 25,
+    "fields": {
+      "year": 2024,
+      "value": 220.45,
+      "indicator": 1,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 26,
+    "fields": {
+      "year": 2025,
+      "value": 226.87,
+      "indicator": 1,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 27,
+    "fields": {
+      "year": 2000,
+      "value": 287.58,
+      "indicator": 1,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 28,
+    "fields": {
+      "year": 2001,
+      "value": 283.51,
+      "indicator": 1,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 29,
+    "fields": {
+      "year": 2002,
+      "value": 296.25,
+      "indicator": 1,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 30,
+    "fields": {
+      "year": 2003,
+      "value": 293.41,
+      "indicator": 1,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 31,
+    "fields": {
+      "year": 2004,
+      "value": 288.49,
+      "indicator": 1,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 32,
+    "fields": {
+      "year": 2005,
+      "value": 291.61,
+      "indicator": 1,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 33,
+    "fields": {
+      "year": 2006,
+      "value": 284.35,
+      "indicator": 1,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 34,
+    "fields": {
+      "year": 2007,
+      "value": 286.41,
+      "indicator": 1,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 35,
+    "fields": {
+      "year": 2008,
+      "value": 281.25,
+      "indicator": 1,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 36,
+    "fields": {
+      "year": 2009,
+      "value": 277.66,
+      "indicator": 1,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 37,
+    "fields": {
+      "year": 2010,
+      "value": 287.36,
+      "indicator": 1,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 38,
+    "fields": {
+      "year": 2011,
+      "value": 277.74,
+      "indicator": 1,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 39,
+    "fields": {
+      "year": 2012,
+      "value": 277.56,
+      "indicator": 1,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 40,
+    "fields": {
+      "year": 2013,
+      "value": 296.15,
+      "indicator": 1,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 41,
+    "fields": {
+      "year": 2014,
+      "value": 290.17,
+      "indicator": 1,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 42,
+    "fields": {
+      "year": 2015,
+      "value": 292.26,
+      "indicator": 1,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 43,
+    "fields": {
+      "year": 2016,
+      "value": 287.95,
+      "indicator": 1,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 44,
+    "fields": {
+      "year": 2017,
+      "value": 296.74,
+      "indicator": 1,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 45,
+    "fields": {
+      "year": 2018,
+      "value": 283.62,
+      "indicator": 1,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 46,
+    "fields": {
+      "year": 2019,
+      "value": 291.69,
+      "indicator": 1,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 47,
+    "fields": {
+      "year": 2020,
+      "value": 278.83,
+      "indicator": 1,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 48,
+    "fields": {
+      "year": 2021,
+      "value": 279.2,
+      "indicator": 1,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 49,
+    "fields": {
+      "year": 2022,
+      "value": 286.18,
+      "indicator": 1,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 50,
+    "fields": {
+      "year": 2023,
+      "value": 278.31,
+      "indicator": 1,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 51,
+    "fields": {
+      "year": 2024,
+      "value": 284.33,
+      "indicator": 1,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 52,
+    "fields": {
+      "year": 2025,
+      "value": 293.15,
+      "indicator": 1,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 53,
+    "fields": {
+      "year": 2000,
+      "value": 298.39,
+      "indicator": 1,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 54,
+    "fields": {
+      "year": 2001,
+      "value": 295.28,
+      "indicator": 1,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 55,
+    "fields": {
+      "year": 2002,
+      "value": 296.51,
+      "indicator": 1,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 56,
+    "fields": {
+      "year": 2003,
+      "value": 297.86,
+      "indicator": 1,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 57,
+    "fields": {
+      "year": 2004,
+      "value": 296.55,
+      "indicator": 1,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 58,
+    "fields": {
+      "year": 2005,
+      "value": 288.19,
+      "indicator": 1,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 59,
+    "fields": {
+      "year": 2006,
+      "value": 286.64,
+      "indicator": 1,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 60,
+    "fields": {
+      "year": 2007,
+      "value": 285.92,
+      "indicator": 1,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 61,
+    "fields": {
+      "year": 2008,
+      "value": 293.75,
+      "indicator": 1,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 62,
+    "fields": {
+      "year": 2009,
+      "value": 294.39,
+      "indicator": 1,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 63,
+    "fields": {
+      "year": 2010,
+      "value": 285.61,
+      "indicator": 1,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 64,
+    "fields": {
+      "year": 2011,
+      "value": 295.86,
+      "indicator": 1,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 65,
+    "fields": {
+      "year": 2012,
+      "value": 297.51,
+      "indicator": 1,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 66,
+    "fields": {
+      "year": 2013,
+      "value": 284.54,
+      "indicator": 1,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 67,
+    "fields": {
+      "year": 2014,
+      "value": 300.77,
+      "indicator": 1,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 68,
+    "fields": {
+      "year": 2015,
+      "value": 281.85,
+      "indicator": 1,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 69,
+    "fields": {
+      "year": 2016,
+      "value": 289.67,
+      "indicator": 1,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 70,
+    "fields": {
+      "year": 2017,
+      "value": 287.92,
+      "indicator": 1,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 71,
+    "fields": {
+      "year": 2018,
+      "value": 295.34,
+      "indicator": 1,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 72,
+    "fields": {
+      "year": 2019,
+      "value": 297.95,
+      "indicator": 1,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 73,
+    "fields": {
+      "year": 2020,
+      "value": 289.5,
+      "indicator": 1,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 74,
+    "fields": {
+      "year": 2021,
+      "value": 294.61,
+      "indicator": 1,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 75,
+    "fields": {
+      "year": 2022,
+      "value": 297.18,
+      "indicator": 1,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 76,
+    "fields": {
+      "year": 2023,
+      "value": 288.79,
+      "indicator": 1,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 77,
+    "fields": {
+      "year": 2024,
+      "value": 283.12,
+      "indicator": 1,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 78,
+    "fields": {
+      "year": 2025,
+      "value": 297.89,
+      "indicator": 1,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 79,
+    "fields": {
+      "year": 2000,
+      "value": 458.02,
+      "indicator": 1,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 80,
+    "fields": {
+      "year": 2001,
+      "value": 459.03,
+      "indicator": 1,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 81,
+    "fields": {
+      "year": 2002,
+      "value": 467.48,
+      "indicator": 1,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 82,
+    "fields": {
+      "year": 2003,
+      "value": 464.11,
+      "indicator": 1,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 83,
+    "fields": {
+      "year": 2004,
+      "value": 451.14,
+      "indicator": 1,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 84,
+    "fields": {
+      "year": 2005,
+      "value": 452.24,
+      "indicator": 1,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 85,
+    "fields": {
+      "year": 2006,
+      "value": 464.76,
+      "indicator": 1,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 86,
+    "fields": {
+      "year": 2007,
+      "value": 470.86,
+      "indicator": 1,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 87,
+    "fields": {
+      "year": 2008,
+      "value": 453.93,
+      "indicator": 1,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 88,
+    "fields": {
+      "year": 2009,
+      "value": 459.44,
+      "indicator": 1,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 89,
+    "fields": {
+      "year": 2010,
+      "value": 463.8,
+      "indicator": 1,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 90,
+    "fields": {
+      "year": 2011,
+      "value": 469.8,
+      "indicator": 1,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 91,
+    "fields": {
+      "year": 2012,
+      "value": 468.79,
+      "indicator": 1,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 92,
+    "fields": {
+      "year": 2013,
+      "value": 465.65,
+      "indicator": 1,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 93,
+    "fields": {
+      "year": 2014,
+      "value": 462.69,
+      "indicator": 1,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 94,
+    "fields": {
+      "year": 2015,
+      "value": 452.4,
+      "indicator": 1,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 95,
+    "fields": {
+      "year": 2016,
+      "value": 465.61,
+      "indicator": 1,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 96,
+    "fields": {
+      "year": 2017,
+      "value": 461.63,
+      "indicator": 1,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 97,
+    "fields": {
+      "year": 2018,
+      "value": 454.65,
+      "indicator": 1,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 98,
+    "fields": {
+      "year": 2019,
+      "value": 470.68,
+      "indicator": 1,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 99,
+    "fields": {
+      "year": 2020,
+      "value": 468.34,
+      "indicator": 1,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 100,
+    "fields": {
+      "year": 2021,
+      "value": 453.33,
+      "indicator": 1,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 101,
+    "fields": {
+      "year": 2022,
+      "value": 461.68,
+      "indicator": 1,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 102,
+    "fields": {
+      "year": 2023,
+      "value": 469.61,
+      "indicator": 1,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 103,
+    "fields": {
+      "year": 2024,
+      "value": 461.76,
+      "indicator": 1,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 104,
+    "fields": {
+      "year": 2025,
+      "value": 467.01,
+      "indicator": 1,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 105,
+    "fields": {
+      "year": 2000,
+      "value": 180.68,
+      "indicator": 2,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 106,
+    "fields": {
+      "year": 2001,
+      "value": 177.33,
+      "indicator": 2,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 107,
+    "fields": {
+      "year": 2002,
+      "value": 176.73,
+      "indicator": 2,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 108,
+    "fields": {
+      "year": 2003,
+      "value": 176.06,
+      "indicator": 2,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 109,
+    "fields": {
+      "year": 2004,
+      "value": 175.9,
+      "indicator": 2,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 110,
+    "fields": {
+      "year": 2005,
+      "value": 168.97,
+      "indicator": 2,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 111,
+    "fields": {
+      "year": 2006,
+      "value": 167.51,
+      "indicator": 2,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 112,
+    "fields": {
+      "year": 2007,
+      "value": 179.59,
+      "indicator": 2,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 113,
+    "fields": {
+      "year": 2008,
+      "value": 175.68,
+      "indicator": 2,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 114,
+    "fields": {
+      "year": 2009,
+      "value": 171.82,
+      "indicator": 2,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 115,
+    "fields": {
+      "year": 2010,
+      "value": 174.19,
+      "indicator": 2,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 116,
+    "fields": {
+      "year": 2011,
+      "value": 176.55,
+      "indicator": 2,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 117,
+    "fields": {
+      "year": 2012,
+      "value": 181.87,
+      "indicator": 2,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 118,
+    "fields": {
+      "year": 2013,
+      "value": 166.0,
+      "indicator": 2,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 119,
+    "fields": {
+      "year": 2014,
+      "value": 179.17,
+      "indicator": 2,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 120,
+    "fields": {
+      "year": 2015,
+      "value": 180.19,
+      "indicator": 2,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 121,
+    "fields": {
+      "year": 2016,
+      "value": 175.1,
+      "indicator": 2,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 122,
+    "fields": {
+      "year": 2017,
+      "value": 182.52,
+      "indicator": 2,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 123,
+    "fields": {
+      "year": 2018,
+      "value": 182.67,
+      "indicator": 2,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 124,
+    "fields": {
+      "year": 2019,
+      "value": 164.86,
+      "indicator": 2,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 125,
+    "fields": {
+      "year": 2020,
+      "value": 183.4,
+      "indicator": 2,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 126,
+    "fields": {
+      "year": 2021,
+      "value": 177.73,
+      "indicator": 2,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 127,
+    "fields": {
+      "year": 2022,
+      "value": 177.37,
+      "indicator": 2,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 128,
+    "fields": {
+      "year": 2023,
+      "value": 180.44,
+      "indicator": 2,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 129,
+    "fields": {
+      "year": 2024,
+      "value": 183.27,
+      "indicator": 2,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 130,
+    "fields": {
+      "year": 2025,
+      "value": 178.37,
+      "indicator": 2,
+      "region": 1,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 131,
+    "fields": {
+      "year": 2000,
+      "value": 383.75,
+      "indicator": 2,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 132,
+    "fields": {
+      "year": 2001,
+      "value": 391.72,
+      "indicator": 2,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 133,
+    "fields": {
+      "year": 2002,
+      "value": 386.04,
+      "indicator": 2,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 134,
+    "fields": {
+      "year": 2003,
+      "value": 380.94,
+      "indicator": 2,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 135,
+    "fields": {
+      "year": 2004,
+      "value": 382.64,
+      "indicator": 2,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 136,
+    "fields": {
+      "year": 2005,
+      "value": 390.66,
+      "indicator": 2,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 137,
+    "fields": {
+      "year": 2006,
+      "value": 389.47,
+      "indicator": 2,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 138,
+    "fields": {
+      "year": 2007,
+      "value": 381.64,
+      "indicator": 2,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 139,
+    "fields": {
+      "year": 2008,
+      "value": 378.34,
+      "indicator": 2,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 140,
+    "fields": {
+      "year": 2009,
+      "value": 382.69,
+      "indicator": 2,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 141,
+    "fields": {
+      "year": 2010,
+      "value": 391.93,
+      "indicator": 2,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 142,
+    "fields": {
+      "year": 2011,
+      "value": 387.04,
+      "indicator": 2,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 143,
+    "fields": {
+      "year": 2012,
+      "value": 387.01,
+      "indicator": 2,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 144,
+    "fields": {
+      "year": 2013,
+      "value": 380.54,
+      "indicator": 2,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 145,
+    "fields": {
+      "year": 2014,
+      "value": 384.66,
+      "indicator": 2,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 146,
+    "fields": {
+      "year": 2015,
+      "value": 385.64,
+      "indicator": 2,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 147,
+    "fields": {
+      "year": 2016,
+      "value": 383.72,
+      "indicator": 2,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 148,
+    "fields": {
+      "year": 2017,
+      "value": 392.2,
+      "indicator": 2,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 149,
+    "fields": {
+      "year": 2018,
+      "value": 388.68,
+      "indicator": 2,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 150,
+    "fields": {
+      "year": 2019,
+      "value": 386.12,
+      "indicator": 2,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 151,
+    "fields": {
+      "year": 2020,
+      "value": 388.13,
+      "indicator": 2,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 152,
+    "fields": {
+      "year": 2021,
+      "value": 381.93,
+      "indicator": 2,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 153,
+    "fields": {
+      "year": 2022,
+      "value": 391.77,
+      "indicator": 2,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 154,
+    "fields": {
+      "year": 2023,
+      "value": 379.6,
+      "indicator": 2,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 155,
+    "fields": {
+      "year": 2024,
+      "value": 383.08,
+      "indicator": 2,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 156,
+    "fields": {
+      "year": 2025,
+      "value": 385.69,
+      "indicator": 2,
+      "region": 1,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 157,
+    "fields": {
+      "year": 2000,
+      "value": 95.13,
+      "indicator": 2,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 158,
+    "fields": {
+      "year": 2001,
+      "value": 93.99,
+      "indicator": 2,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 159,
+    "fields": {
+      "year": 2002,
+      "value": 103.22,
+      "indicator": 2,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 160,
+    "fields": {
+      "year": 2003,
+      "value": 100.74,
+      "indicator": 2,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 161,
+    "fields": {
+      "year": 2004,
+      "value": 91.67,
+      "indicator": 2,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 162,
+    "fields": {
+      "year": 2005,
+      "value": 93.5,
+      "indicator": 2,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 163,
+    "fields": {
+      "year": 2006,
+      "value": 102.83,
+      "indicator": 2,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 164,
+    "fields": {
+      "year": 2007,
+      "value": 88.25,
+      "indicator": 2,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 165,
+    "fields": {
+      "year": 2008,
+      "value": 100.85,
+      "indicator": 2,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 166,
+    "fields": {
+      "year": 2009,
+      "value": 102.04,
+      "indicator": 2,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 167,
+    "fields": {
+      "year": 2010,
+      "value": 96.3,
+      "indicator": 2,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 168,
+    "fields": {
+      "year": 2011,
+      "value": 92.32,
+      "indicator": 2,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 169,
+    "fields": {
+      "year": 2012,
+      "value": 85.63,
+      "indicator": 2,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 170,
+    "fields": {
+      "year": 2013,
+      "value": 104.92,
+      "indicator": 2,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 171,
+    "fields": {
+      "year": 2014,
+      "value": 91.87,
+      "indicator": 2,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 172,
+    "fields": {
+      "year": 2015,
+      "value": 92.66,
+      "indicator": 2,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 173,
+    "fields": {
+      "year": 2016,
+      "value": 91.41,
+      "indicator": 2,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 174,
+    "fields": {
+      "year": 2017,
+      "value": 89.47,
+      "indicator": 2,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 175,
+    "fields": {
+      "year": 2018,
+      "value": 101.67,
+      "indicator": 2,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 176,
+    "fields": {
+      "year": 2019,
+      "value": 94.4,
+      "indicator": 2,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 177,
+    "fields": {
+      "year": 2020,
+      "value": 92.28,
+      "indicator": 2,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 178,
+    "fields": {
+      "year": 2021,
+      "value": 97.3,
+      "indicator": 2,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 179,
+    "fields": {
+      "year": 2022,
+      "value": 104.75,
+      "indicator": 2,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 180,
+    "fields": {
+      "year": 2023,
+      "value": 97.84,
+      "indicator": 2,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 181,
+    "fields": {
+      "year": 2024,
+      "value": 92.55,
+      "indicator": 2,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 182,
+    "fields": {
+      "year": 2025,
+      "value": 104.35,
+      "indicator": 2,
+      "region": 2,
+      "industry": 1
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 183,
+    "fields": {
+      "year": 2000,
+      "value": 214.27,
+      "indicator": 2,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 184,
+    "fields": {
+      "year": 2001,
+      "value": 212.04,
+      "indicator": 2,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 185,
+    "fields": {
+      "year": 2002,
+      "value": 221.38,
+      "indicator": 2,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 186,
+    "fields": {
+      "year": 2003,
+      "value": 220.6,
+      "indicator": 2,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 187,
+    "fields": {
+      "year": 2004,
+      "value": 219.17,
+      "indicator": 2,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 188,
+    "fields": {
+      "year": 2005,
+      "value": 223.54,
+      "indicator": 2,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 189,
+    "fields": {
+      "year": 2006,
+      "value": 217.91,
+      "indicator": 2,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 190,
+    "fields": {
+      "year": 2007,
+      "value": 215.9,
+      "indicator": 2,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 191,
+    "fields": {
+      "year": 2008,
+      "value": 216.86,
+      "indicator": 2,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 192,
+    "fields": {
+      "year": 2009,
+      "value": 207.65,
+      "indicator": 2,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 193,
+    "fields": {
+      "year": 2010,
+      "value": 207.42,
+      "indicator": 2,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 194,
+    "fields": {
+      "year": 2011,
+      "value": 224.26,
+      "indicator": 2,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 195,
+    "fields": {
+      "year": 2012,
+      "value": 206.12,
+      "indicator": 2,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 196,
+    "fields": {
+      "year": 2013,
+      "value": 215.56,
+      "indicator": 2,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 197,
+    "fields": {
+      "year": 2014,
+      "value": 212.48,
+      "indicator": 2,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 198,
+    "fields": {
+      "year": 2015,
+      "value": 221.95,
+      "indicator": 2,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 199,
+    "fields": {
+      "year": 2016,
+      "value": 220.6,
+      "indicator": 2,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 200,
+    "fields": {
+      "year": 2017,
+      "value": 216.06,
+      "indicator": 2,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 201,
+    "fields": {
+      "year": 2018,
+      "value": 209.94,
+      "indicator": 2,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 202,
+    "fields": {
+      "year": 2019,
+      "value": 207.42,
+      "indicator": 2,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 203,
+    "fields": {
+      "year": 2020,
+      "value": 213.58,
+      "indicator": 2,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 204,
+    "fields": {
+      "year": 2021,
+      "value": 224.15,
+      "indicator": 2,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 205,
+    "fields": {
+      "year": 2022,
+      "value": 208.94,
+      "indicator": 2,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 206,
+    "fields": {
+      "year": 2023,
+      "value": 222.11,
+      "indicator": 2,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 207,
+    "fields": {
+      "year": 2024,
+      "value": 209.21,
+      "indicator": 2,
+      "region": 2,
+      "industry": 2
+    }
+  },
+  {
+    "model": "core.performancevalue",
+    "pk": 208,
+    "fields": {
+      "year": 2025,
+      "value": 215.15,
+      "indicator": 2,
+      "region": 2,
+      "industry": 2
+    }
+  }
+]
