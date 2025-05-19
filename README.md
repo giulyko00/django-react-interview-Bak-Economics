@@ -42,19 +42,21 @@ Feel free to use any react chart library, it should be a line chart where the Y 
 
 We have provided some base models and fixtures, feel free to make any modifications you deem necessary.
 
-For a second assignment, make only 2 of the 3 selectors required. If one of the selectors is empty, the API will return all found values for that Definition and display each one as a line in the chart. For example if only Indicator and Industry are filled
+For a second assignment, make only 2 of the 3 selectors required. If one of the selectors is empty, the API will return all found values for that Definition and display each one as a line in the chart. For example if only Indicator and Industry are filled, values for the selected Indicator and Industry for all Regions found will be returned by the API and one line per Region will be rendered in the line chart.
 
 
 # Extra
 
 If you have some extra time and would like to add features, some interesting ones are:
 
+- Selectors are now multi selects and data is filtered and displayed according to that
 - User login, only allow authenticated users to fetch the API (using django User's module)
 - UI/UX (anything you can think of, feel free to use any styling libraries to enhance the app's visuals and feel)
 - Filter by year (can be range, can be multi select of years or maybe a solution that includes both)
 - Another way of visualizing the data you can think of
 - Add metadata to PerformanceValue (date added, source, etc) and display it in the chart
 - API tests
+- Error handling
 
 or really anything that you think might be cool to add.
 
