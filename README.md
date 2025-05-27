@@ -1,7 +1,7 @@
 # Django React Interview
 This is a basic django/react interview, with a few direct requests and a lot of freedom for adding extra features.
 
-The assignment shouldn't take you more than one hour. Feel free to add as many extra features from the extra section as you want but please try to keep the amount of time you dedicate to this interview to roughly one hour.
+The assignment shouldn't take you more than one hour and a half. Feel free to add as many extra features from the extra section as you want but please try to keep the amount of time you dedicate to this interview to roughly one hour and a half, we can always discuss how you would have implemented the extras in the follow up interview.
 
 Good luck!
 
