@@ -48,4 +48,17 @@
 
 #11 [django] resolving provenance for metadata file
 #11 DONE 0.0s
-]633;D;0]633;P;Cwd=C:/Users/doria/Desktop/django-react-interview-giulio
+]633;D;0]633;P;Cwd=C:/Users/doria/Desktop/django-react-interview-giulio]633;E;clear;2f2c57d4-84d6-4635-9c26-29ce643fbf30]633;C[H[2J[3J]633;D;0]633;P;Cwd=C:/Users/doria/Desktop/django-react-interview-giulio]633;E;cd frontend/;2f2c57d4-84d6-4635-9c26-29ce643fbf30]633;C]633;D;0]633;P;Cwd=C:/Users/doria/Desktop/django-react-interview-giulio/frontend]633;E;npm run dev;2f2c57d4-84d6-4635-9c26-29ce643fbf30]633;C
+> app@0.0.0 dev
+> vite
+
+[2m17:02:58[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m Re-optimizing dependencies because lockfile has changed
+
+  [32m[1mVITE[22m v6.3.5[39m  [2mready in [0m[1m668[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://localhost:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://192.168.1.62:[1m5173[22m/[39m
+  [32m➜[39m  [1mNetwork[22m: [36mhttp://172.22.160.1:[1m5173[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+
+]633;D;130]633;P;Cwd=C:/Users/doria/Desktop/django-react-interview-giulio/frontend
