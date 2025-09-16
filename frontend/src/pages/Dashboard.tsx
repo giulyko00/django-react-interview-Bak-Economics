@@ -212,7 +212,7 @@ function Dashboard() {
                         </CardDescription>
                     </CardHeader>
                     <CardContent>
-                        <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+                        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 items-start">
                             <div className="space-y-2">
                                 <label className="text-sm font-medium">Indicator</label>
                                 <MultiSelect
@@ -267,19 +267,21 @@ function Dashboard() {
                         {isLoading && (
                             <div className="text-center py-8">
                                 <RefreshCw className="h-8 w-8 animate-spin mx-auto mb-2" />
-                                Loading data...
+                                <p>Loading data...</p>
                             </div>
                         )}
-                        
+
                         {!isLoading && !error && Object.keys(chartData).length > 0 && (
-                            <div className="h-96">
-                                <Line data={chartJsData} options={chartOptions} />
+                            <div className="w-full flex justify-center items-center">
+                                <div className="relative h-[400px] w-full max-w-5xl">
+                                    <Line data={chartJsData} options={chartOptions} />
+                                </div>
                             </div>
                         )}
-                        
+
                         {!isLoading && !error && Object.keys(chartData).length === 0 && (
-                            <div className="text-muted-foreground text-center py-8">
-                                Select at least 2 filters to display data
+                             <div className="text-center py-8">
+                                <p>No data to display. Please select at least two filters.</p>
                             </div>
                         )}
                     </CardContent>

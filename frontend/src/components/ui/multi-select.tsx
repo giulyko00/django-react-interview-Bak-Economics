@@ -50,13 +50,13 @@ function MultiSelect({
           role="combobox"
           aria-expanded={open}
           className={cn(
-            `w-full justify-between ${selected.length > 1 ? "h-full" : "h-10"}`,
+            `w-full justify-between min-h-[2.5rem] ${selected.length > 1 ? "h-auto" : "h-10"}`,
             disabled ? "cursor-not-allowed opacity-50" : "",
             className
           )}
           onClick={() => !disabled && setOpen(!open)}
         >
-          <div className="flex gap-1 flex-wrap">
+          <div className="flex gap-1 flex-wrap flex-1 min-w-0">
             {selected.length > 0 ? (
               selected.map((item) => {
                 const option = options.find(opt => opt.value === item);
@@ -64,22 +64,22 @@ function MultiSelect({
                   <Badge
                     variant="secondary"
                     key={item}
-                    className="mr-1 mb-1"
+                    className="mr-1 mb-1 text-xs max-w-[120px] truncate"
                     onClick={(e) => {
                       e.stopPropagation(); // Prevent popover from opening
                       handleUnselect(item);
                     }}
                   >
-                    {option ? option.label : item}
-                    <X className="ml-1 h-4 w-4 cursor-pointer" />
+                    <span className="truncate">{option ? option.label : item}</span>
+                    <X className="ml-1 h-3 w-3 cursor-pointer flex-shrink-0" />
                   </Badge>
                 );
               })
             ) : (
-              <span>{placeholder}</span>
+              <span className="text-muted-foreground">{placeholder}</span>
             )}
           </div>
-          <ChevronsUpDown className="h-4 w-4 shrink-0 opacity-50" />
+          <ChevronsUpDown className="h-4 w-4 shrink-0 opacity-50 ml-2" />
         </Button>
       </PopoverTrigger>
       <PopoverContent className="w-full p-0">
