@@ -119,6 +119,18 @@ function App() {
         <div className="app-container">
             <header>
                 <h1>Economic Indicator Dashboard</h1>
+                <nav style={{ marginTop: '1rem' }}>
+                    <a href="/dashboard" style={{ 
+                        color: '#646cff', 
+                        textDecoration: 'none',
+                        padding: '0.5rem 1rem',
+                        border: '1px solid #646cff',
+                        borderRadius: '4px',
+                        display: 'inline-block'
+                    }}>
+                        Go to Advanced Dashboard →
+                    </a>
+                </nav>
             </header>
 
             <div className="selectors-container">

@@ -27,54 +27,72 @@ class IndustryListView(generics.ListAPIView):
 
 class PerformanceValueAPIView(APIView):
     def get(self, request, *args, **kwargs):
-        indicator_id = request.query_params.get("indicator")
-        region_id = request.query_params.get("region")
-        industry_id = request.query_params.get("industry")
+        indicator_ids = request.query_params.getlist("indicator")
+        region_ids = request.query_params.getlist("region")
+        industry_ids = request.query_params.getlist("industry")
 
-        # Basic validation: at least two selectors must be present
-        if [indicator_id, region_id, industry_id].count(None) > 1:
+        # Basic validation: at least two filter types must be present
+        active_filters = sum([1 for f in [indicator_ids, region_ids, industry_ids] if f])
+        if active_filters < 2:
             return Response(
-                {"error": "At least two filters are required: indicator, region, or industry."},
+                {"error": "At least two different filter types are required: indicator, region, or industry."},
                 status=400,
             )
 
         filters = {}
-        if indicator_id:
-            filters["indicator_id"] = indicator_id
-        if region_id:
-            filters["region_id"] = region_id
-        if industry_id:
-            filters["industry_id"] = industry_id
+        if indicator_ids:
+            filters["indicator_id__in"] = indicator_ids
+        if region_ids:
+            filters["region_id__in"] = region_ids
+        if industry_ids:
+            filters["industry_id__in"] = industry_ids
 
-        queryset = PerformanceValue.objects.filter(**filters).order_by("year")
+        queryset = PerformanceValue.objects.filter(**filters).select_related('indicator', 'region', 'industry').order_by("year")
 
-        # First assignment: all 3 selectors are present
-        if indicator_id and region_id and industry_id:
-            serializer = PerformanceValueSerializer(queryset, many=True)
-            return Response({
-                "series_name": "Performance",
-                "series_data": serializer.data
-            })
-
-        # Second assignment: one selector is missing
-        response_data = {}
+        # Determine the grouping field
         group_by_field = None
+        multi_select_fields = []
+        if len(indicator_ids) > 1: multi_select_fields.append('indicator')
+        if len(region_ids) > 1: multi_select_fields.append('region')
+        if len(industry_ids) > 1: multi_select_fields.append('industry')
 
-        if not region_id:
-            group_by_field = "region"
-        elif not industry_id:
-            group_by_field = "industry"
-        elif not indicator_id:
-            # This case is not explicitly requested, but we can support it
-            group_by_field = "indicator"
+        # For simplicity, we only support multi-select on one dimension at a time for grouping
+        if len(multi_select_fields) == 1:
+            group_by_field = multi_select_fields[0]
+        # If no multi-select, group by the missing field (original logic)
+        elif len(multi_select_fields) == 0:
+            if not region_ids:
+                group_by_field = "region"
+            elif not industry_ids:
+                group_by_field = "industry"
+            elif not indicator_ids:
+                group_by_field = "indicator"
 
+        # If there's a clear dimension to group by, create multiple series
         if group_by_field:
-            # Group data by the missing field's name
+            response_data = {}
             for item in queryset:
                 key_obj = getattr(item, group_by_field)
                 key_name = key_obj.name
                 if key_name not in response_data:
                     response_data[key_name] = []
                 response_data[key_name].append({"year": item.year, "value": item.value})
+            return Response(response_data)
 
-        return Response(response_data)
+        # Otherwise, return a single series (e.g., all 3 filters are single values)
+        else:
+            serializer = PerformanceValueSerializer(queryset, many=True)
+            series_name = "Performance"
+            if queryset.exists():
+                # Create a descriptive name for the single series
+                sample = queryset.first()
+                name_parts = []
+                if indicator_ids: name_parts.append(sample.indicator.name)
+                if region_ids: name_parts.append(sample.region.name)
+                if industry_ids: name_parts.append(sample.industry.name)
+                series_name = " - ".join(name_parts)
+
+            return Response({
+                "series_name": series_name,
+                "series_data": serializer.data
+            })
