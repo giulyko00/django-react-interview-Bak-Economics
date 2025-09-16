@@ -1,0 +1,51 @@
+]633;D;2]633;P;Cwd=C:/Users/doria/Desktop/django-react-interview-giulio]633;E;docker compose up --build -d django;2f2c57d4-84d6-4635-9c26-29ce643fbf30]633;CCompose can now delegate builds to bake for better performance.
+ To do so, set COMPOSE_BAKE=true.
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [django internal] load build definition from Dockerfile
+#1 transferring dockerfile: 320B 0.0s done
+#1 DONE 0.1s
+
+#2 [django internal] load metadata for docker.io/library/python:3.12-slim
+#2 DONE 1.0s
+
+#3 [django internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.1s
+
+#4 [django internal] load build context
+#4 transferring context: 5.01kB 0.0s done
+#4 DONE 0.1s
+
+#5 [django 1/5] FROM docker.io/library/python:3.12-slim@sha256:abc799c7ee22b0d66f46c367643088a35e048bbabd81212d73c2323aed38c64f
+#5 resolve docker.io/library/python:3.12-slim@sha256:abc799c7ee22b0d66f46c367643088a35e048bbabd81212d73c2323aed38c64f
+#5 resolve docker.io/library/python:3.12-slim@sha256:abc799c7ee22b0d66f46c367643088a35e048bbabd81212d73c2323aed38c64f 0.2s done
+#5 DONE 0.2s
+
+#6 [django 2/5] WORKDIR /app
+#6 CACHED
+
+#7 [django 3/5] COPY requirements.txt .
+#7 CACHED
+
+#8 [django 4/5] RUN pip install --upgrade pip && pip install -r requirements.txt
+#8 CACHED
+
+#9 [django 5/5] COPY . .
+#9 DONE 0.3s
+
+#10 [django] exporting to image
+#10 exporting layers
+#10 exporting layers 0.3s done
+#10 exporting manifest sha256:e507ec1a5e4ea9d6a72133a3ca0a2465152a773fd958c8be565cc2a76604af17 0.1s done
+#10 exporting config sha256:a6cfd03589bfb25cf71209685320760699acea6104bbdf02ed13bd7e24b0b612 0.0s done
+#10 exporting attestation manifest sha256:73bbf6fe758829d7128dd4e02ca397761d8a369f57e13a577fb7459d71b1a814 0.1s done
+#10 exporting manifest list sha256:4f9a27488ba9c8dd07fecc0889aa314dd1cdc322d490203aac5ac4242c0ebc6e
+#10 exporting manifest list sha256:4f9a27488ba9c8dd07fecc0889aa314dd1cdc322d490203aac5ac4242c0ebc6e 0.1s done
+#10 naming to docker.io/library/django-react-interview-giulio-django:latest done
+#10 unpacking to docker.io/library/django-react-interview-giulio-django:latest 0.1s done
+#10 DONE 0.7s
+
+#11 [django] resolving provenance for metadata file
+#11 DONE 0.0s
+]633;D;0]633;P;Cwd=C:/Users/doria/Desktop/django-react-interview-giulio
