@@ -1,5 +1,4 @@
 import * as React from "react"
-import { cva, type VariantProps } from "class-variance-authority"
 import { Check, X, ChevronsUpDown } from "lucide-react"
 
 import { cn } from "@/lib/utils"
@@ -26,6 +25,7 @@ interface MultiSelectProps {
   onChange: React.Dispatch<React.SetStateAction<string[]>>;
   className?: string;
   placeholder?: string;
+  disabled?: boolean;
 }
 
 function MultiSelect({ 
@@ -33,7 +33,8 @@ function MultiSelect({
   selected, 
   onChange, 
   className, 
-  placeholder = "Select options..." 
+  placeholder = "Select options...",
+  disabled = false
 }: MultiSelectProps) {
   const [open, setOpen] = React.useState(false);
 
@@ -43,13 +44,17 @@ function MultiSelect({
 
   return (
     <Popover open={open} onOpenChange={setOpen}>
-      <PopoverTrigger asChild>
+      <PopoverTrigger asChild disabled={disabled}>
         <Button
           variant="outline"
           role="combobox"
           aria-expanded={open}
-          className={`w-full justify-between ${selected.length > 1 ? "h-full" : "h-10"}`}
-          onClick={() => setOpen(!open)}
+          className={cn(
+            `w-full justify-between ${selected.length > 1 ? "h-full" : "h-10"}`,
+            disabled ? "cursor-not-allowed opacity-50" : "",
+            className
+          )}
+          onClick={() => !disabled && setOpen(!open)}
         >
           <div className="flex gap-1 flex-wrap">
             {selected.length > 0 ? (

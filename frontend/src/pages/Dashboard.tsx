@@ -67,6 +67,12 @@ function Dashboard() {
     const [isLoading, setIsLoading] = useState<boolean>(false);
     const [error, setError] = useState<string | null>(null);
 
+    const multiSelectSource = 
+        selectedIndicators.length > 1 ? 'indicator' :
+        selectedRegions.length > 1 ? 'region' :
+        selectedIndustries.length > 1 ? 'industry' :
+        null;
+
     const fetchSelectorData = async () => {
         try {
             const [indicatorsRes, regionsRes, industriesRes] = await Promise.all([
@@ -214,6 +220,7 @@ function Dashboard() {
                                     selected={selectedIndicators}
                                     onChange={setSelectedIndicators}
                                     placeholder="Select Indicator(s)"
+                                    disabled={!!(multiSelectSource && multiSelectSource !== 'indicator')}
                                 />
                             </div>
 
@@ -224,6 +231,7 @@ function Dashboard() {
                                     selected={selectedRegions}
                                     onChange={setSelectedRegions}
                                     placeholder="Select Region(s)"
+                                    disabled={!!(multiSelectSource && multiSelectSource !== 'region')}
                                 />
                             </div>
 
@@ -234,6 +242,7 @@ function Dashboard() {
                                     selected={selectedIndustries}
                                     onChange={setSelectedIndustries}
                                     placeholder="Select Industry(s)"
+                                    disabled={!!(multiSelectSource && multiSelectSource !== 'industry')}
                                 />
                             </div>
                         </div>
